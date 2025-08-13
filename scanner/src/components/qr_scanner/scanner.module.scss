@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+.formfield {
+  display: block;
+  width: 400px;
+  height: 33px;
+  margin-top: 15px;
+  padding: 8px;
+  border: 2px solid rgb(7, 181, 193);
+  border-radius: 5px;
+}
+label {
+  font-size: 16px;
+}
+.formgroup {
+  margin: 20px;
+}
+button {
+  height: 35px;
+  width: 150px;
+  border-radius: 5px;
+  font-family: sans-serif;
+}
+.generatebtn {
+  border: none;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.downloadbtn {
+  margin: 15px;
+  border: none;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.form {
+  font-family: sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
